@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre mim</title>
+  <link rel="stylesheet" href="../assets/css/style_modelo1.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="site-logo">Meu Portal de Estudos</div>
+
+    <nav class="nav-menu">
+      <a href="../index_modelo1.html">Início</a>
+      <a href="sobre.html">Voltar: Sobre mim</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <a class="voltar-area" href="../index_modelo1.html">← Voltar para Início</a>
+
+  <h1 class="page-title">Sobre mim</h1>
+  <p class="page-desc">
+    Um pouco sobre quem eu sou, meus interesses e minhas metas.
+  </p>
+
+  <section class="content-block">
+    <h2>Apresentação</h2>
+    <p>
+      Meu nome é Pedro Henrick Faustino da Silva. Sou estudante e tenho grande
+      interesse por tecnologia, jogos de luta e criação de projetos simples e
+      práticos. Gosto de aprender sobre desenvolvimento web, IoT e também tenho
+      afinidade com áreas artísticas e esportivas.
+    </p>
+    <p>
+      Este site foi criado como meu portfólio e espaço de estudos, reunindo
+      conteúdos das áreas do saber e registros das atividades feitas ao longo do
+      ano.
+    </p>
+  </section>
+
+  <section class="content-block">
+    <h2>Minhas Fotos</h2>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+      <img src="../assets/img/1.jpg" alt="Minha Foto" style="width: 220px; height: 220px; object-fit: cover; border-radius: 12px;">
+      <img src="../assets/img/2.jpg" alt="Minha Foto" style="width: 220px; height: 220px; object-fit: cover; border-radius: 12px;">
+      <img src="../assets/img/3.png" alt="Minha Foto" style="width: 220px; height: 220px; object-fit: cover; border-radius: 12px;">
+    </div>
+  </section>
+
+  <section class="content-block">
+    <h2>Interesses principais</h2>
+    <ul>
+      <li>Programação e eletrônica embarcada (ESP32, Arduino).</li>
+      <li>Criação de interfaces e sites.</li>
+      <li>Esportes e atividades de bem-estar.</li>
+      <li>Projetos práticos e criativos.</li>
+    </ul>
+  </section>
+
+  <section class="content-block">
+    <h2>Contato</h2>
+
+    <form action="/api/contato" method="POST">
+      <label>Nome:</label><br>
+      <input type="text" name="nome" required><br><br>
+
+      <label>E-mail:</label><br>
+      <input type="email" name="email" required><br><br>
+
+      <label>Mensagem:</label><br>
+      <textarea name="mensagem" rows="5" required></textarea><br><br>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  © 2025 · Portal Acadêmico e Portfólio Pessoal
+</footer>
+
+</body>
+</html>
